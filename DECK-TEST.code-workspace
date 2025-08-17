@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../../AppData/Local/VirtualDJ/Devices"
+		},
+		{
+			"path": "../../../../AppData/Local/VirtualDJ/Mappers"
+		}
+	],
+	"settings": {}
+}
